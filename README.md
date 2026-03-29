@@ -1,1 +1,1 @@
-# -abhisar080605-pixel
+hello i am abhisar pporwal , first year b texh student (2025-2029), student at VIT bhopal university . I am currently pursuing my btech degree in computer science engineering. My future goal is to build a susccesful career in tech industry by continuously enhancing my skills in emerging technologies like developement and AI/ML etc. 
